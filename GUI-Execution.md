@@ -1,4 +1,4 @@
-### Running configuration through the UI (kombiqt) shipped with kombi
+**Running configuration through the UI (kombiqt) shipped with kombi**
 
 Note: right-click on the image sequence to list the available tasks
 ```bash
