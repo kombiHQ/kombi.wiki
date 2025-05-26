@@ -1,7 +1,7 @@
 This is the official documentation hub for Kombi.
 
 <p align="left">
-    <img src="https://github.com/kombiHQ/kombi/blob/master/data/ui/icons/kombi.png?v=2" with="256" height="256"/>
+    <img src="https://github.com/kombiHQ/kombi/blob/master/src/kombiqt/resources/icons/kombi.png?v=2" with="256" height="256"/>
 </p>
 
 ### Documentation:
